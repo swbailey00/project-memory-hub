@@ -1,0 +1,14 @@
+[
+  {
+    "id": "dec_20260419_150500",
+    "summary": "Use file-based storage in V1",
+    "rationale": "Keeps the system transparent, inspectable, and easy to contribute to.",
+    "status": "accepted",
+    "date": "2026-04-19",
+    "tags": [
+      "storage",
+      "v1"
+    ]
+  }
+]
+

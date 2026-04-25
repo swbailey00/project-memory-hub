@@ -1,0 +1,94 @@
+[
+  {
+    "id": "conv_alpha",
+    "title": "Importer design discussion",
+    "create_time": 1713552000.0,
+    "update_time": 1713555600.0,
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": ["user_1"]
+      },
+      "user_1": {
+        "id": "user_1",
+        "parent": "root",
+        "children": ["assistant_1"],
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "We need a file-first project memory importer."
+            ]
+          }
+        }
+      },
+      "assistant_1": {
+        "id": "assistant_1",
+        "parent": "user_1",
+        "children": [],
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Start with raw preservation, normalized summaries, and handoff generation."
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "conv_beta",
+    "title": "Code block example",
+    "create_time": "2026-04-19T18:00:00Z",
+    "update_time": "2026-04-19T18:30:00Z",
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": ["user_2"]
+      },
+      "user_2": {
+        "id": "user_2",
+        "parent": "root",
+        "children": ["assistant_2"],
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Can you sketch the CLI commands?"
+            ]
+          }
+        }
+      },
+      "assistant_2": {
+        "id": "assistant_2",
+        "parent": "user_2",
+        "children": [],
+        "message": {
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Sure:\\n```python\\nprint('pmh import chatgpt')\\n```"
+            ]
+          }
+        }
+      }
+    }
+  }
+]

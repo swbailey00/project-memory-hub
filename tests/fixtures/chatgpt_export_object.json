@@ -1,0 +1,52 @@
+{
+  "conversations": [
+    {
+      "id": "conv_gamma",
+      "title": "Wrapped export shape",
+      "create_time": 1713552001.0,
+      "update_time": 1713555601.0,
+      "mapping": {
+        "root": {
+          "id": "root",
+          "message": null,
+          "parent": null,
+          "children": ["user_1"]
+        },
+        "user_1": {
+          "id": "user_1",
+          "parent": "root",
+          "children": ["assistant_1"],
+          "message": {
+            "author": {
+              "role": "user"
+            },
+            "create_time": 1713552001.0,
+            "content": {
+              "parts": [
+                {
+                  "text": "This one uses an object wrapper."
+                }
+              ]
+            }
+          }
+        },
+        "assistant_1": {
+          "id": "assistant_1",
+          "parent": "user_1",
+          "children": [],
+          "message": {
+            "author": {
+              "role": "assistant"
+            },
+            "create_time": 1713552601.0,
+            "content": {
+              "parts": [
+                "Still should import without drama."
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "q_20260419_151000",
+    "question": "How should future non-ChatGPT importers fit into the normalized source model?",
+    "context": "V1 should not overfit to a single export format.",
+    "status": "open",
+    "created_at": "2026-04-19T15:10:00Z",
+    "tags": [
+      "imports",
+      "future"
+    ]
+  }
+]
+

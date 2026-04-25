@@ -1,0 +1,32 @@
+[
+  {
+    "id": "conv_dir",
+    "title": "Directory export shape",
+    "create_time": 1713552002.0,
+    "update_time": 1713555602.0,
+    "mapping": {
+      "root": {
+        "id": "root",
+        "message": null,
+        "parent": null,
+        "children": ["user_1"]
+      },
+      "user_1": {
+        "id": "user_1",
+        "parent": "root",
+        "children": [],
+        "message": {
+          "author": {
+            "role": "user"
+          },
+          "create_time": 1713552002.0,
+          "content": {
+            "parts": [
+              "Importing from a directory should work too."
+            ]
+          }
+        }
+      }
+    }
+  }
+]
